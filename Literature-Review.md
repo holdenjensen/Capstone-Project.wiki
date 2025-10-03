@@ -17,6 +17,7 @@ Open source scripts for cookie parsing show how to query common cookie databases
 Conclusion. Existing standards, developer docs, and forensic tools identify what artifacts exist and where they live, but they do not provide a narrow, reproducible pipeline that extracts cookies and cache from one browser profile, normalizes fields, and publishes a simple HTML timeline backed by a small database. The proposed work fills that gap by delivering a lightweight extractor and report tailored to a single desktop browser.
 
 References:
+
 W3C (World Wide Web Consortium). Indexed Database API (IndexedDB). Available: https://www.w3.org/TR/IndexedDB/
  (accessed February 10, 2025).
 
