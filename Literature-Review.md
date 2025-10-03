@@ -1,4 +1,4 @@
-Review of Prior Work on Browser Artifacts, Cookies, and Cache
+**Review of Prior Work on Browser Artifacts, Cookies, and Cache**
 
 Web browsers persist a significant amount of user activity through cookies, cache objects, and local storage. These artifacts can reveal hostnames, access times, and session behavior that are useful in investigations. Prior work spans standards documents, developer documentation, and forensic tools. The following review summarizes major sources and explains why each leaves room for a focused, timeline oriented analyzer for one browser context.
 
@@ -14,9 +14,9 @@ Prior academic work on browser storage forensics has emphasized IndexedDB and se
 
 Open source scripts for cookie parsing show how to query common cookie databases like Cookies SQLite for Chrome based browsers and Cookies sqlite for Firefox. Many scripts extract rows but do not normalize timestamps, join with cache hits, or publish a clean HTML timeline that an investigator can hand off. Therefore, the scripts are a good starting point but do not deliver the complete timeline oriented output this project proposes.
 
-Conclusion. Existing standards, developer docs, and forensic tools identify what artifacts exist and where they live, but they do not provide a narrow, reproducible pipeline that extracts cookies and cache from one browser profile, normalizes fields, and publishes a simple HTML timeline backed by a small database. The proposed work fills that gap by delivering a lightweight extractor and report tailored to a single desktop browser.
+Conclusion: Existing standards, developer docs, and forensic tools identify what artifacts exist and where they live, but they do not provide a narrow, reproducible pipeline that extracts cookies and cache from one browser profile, normalizes fields, and publishes a simple HTML timeline backed by a small database. The proposed work fills that gap by delivering a lightweight extractor and report tailored to a single desktop browser.
 
-References:
+****Ref**erences**:****
 
 W3C (World Wide Web Consortium). Indexed Database API (IndexedDB). Available: https://www.w3.org/TR/IndexedDB/
  (accessed February 10, 2025).
